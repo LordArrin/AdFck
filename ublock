@@ -3,7 +3,7 @@
 ! Description: Custom filter list for using with the ad blocker
 ! Homepage: https://github.com/LordArrin/AdFck
 ! License: https://github.com/LordArrin/AdFck/blob/main/LICENSE
-! Last modified: 13 October 2026 09:22
+! Last modified: 26 October 2026 08:39
 ! Expires: 24 hours (update frequency)
 ! Issues: https://github.com/LordArrin/AdFck/issues
 ! Syntax: uBlock Origin
@@ -224,7 +224,9 @@ auchan.ru##.footer, .seoText
 audio-extractor.net###allapps-extension-popup, .copyright, .menu
 audio2edit.com##.queue-complete.priority-item > p, .bg-warning.queue-btn.btn, footer, .content-breaker, .fadeInDown.animated.alert-warning, .footer
 auth.tuya.com##[class*="left_2jog-"]
+author.today##.work-updates > .placement.book-row:upward(3)
 author.today###banner\.at-col-07\.23, .aside-banner, .col-xs-3 > .panel-default.panel, .footer, .genre-s-footer, .pb-lg.pr.pl.genre-s-footer, .slick-slider.slick-initialized.section-f-books.slick-container, [href="/discussions"], aside-widget > .panel, li.accordion-item:nth-of-type(5), li:nth-of-type(6) > .item-link-no-icon.item-content.item-link, .ribbon
+author.today##noindex > .panel
 aviasales.*##[class*="CookieBanner_"], [class*="Share_"], [class*="SubscriptionInline_"]
 aviasales.*###tippy-2
 avito.ru##._01aa00209403473e
@@ -237,6 +239,7 @@ avito.ru##.d6e30380b8439282
 avito.ru##.js-footer-app, [class*="styles-module-footer-"]
 avito.ru##.js-promo-sticky-container
 avito.ru##.nav-container-HEADER
+avito.ru##.root_animation-ee8a6b60ed4b1396
 avito.ru##.top_main-_454637316e6d4e5a
 avito.ru##.top-banner-module-root-_R_Ad
 avito.ru##[alt="Настоящие скидки"]
@@ -399,6 +402,7 @@ elektroda.*##.title-swicher-wrapper
 estmebelshop.ru##.bottom_block_foot
 euronews.com##.widget--align-center
 extract-audio-online.com###ouibounce-modal, .floating-widget, .modal-content
+f95zone.to###floating-ad-wrapper
 f95zone.to###tn7k9m2x
 f95zone.to###topNotice, .p-footer, .uix_newIndicator
 fanbox.cc##[class*="Footer__Wrapper-"]
@@ -412,6 +416,7 @@ fboom.me###footer, [class*="premium-"]
 fex.net##.fs-page__sidebar-wrapper, .layout__footer
 ficbook.net##.fanfic-hat-cover-picture, .page-footer, .ds-label-hot
 ficbook.net##.gap-8.align-items-start.flex-column.d-flex.primary-box
+ficbook.net##.home-promo
 ficbook.net##.jsVueComponent.d-contents > .btn-top-bar
 ficbook.net##.primary-box-with-button, .page-footer, .fanfic-hat-cover-picture
 ficbook.net##.user-badge
@@ -434,6 +439,10 @@ fimfiction.net##ul.navigation-drawer-list [href="/faq"]
 fimfiction.net##ul.navigation-drawer-list [href="/rules"]
 fimfiction.net##ul.navigation-drawer-list > li > [href="/writing-guide"]
 firmware.gem-flash.com###footer, [src="https://unlock.gem-flash.com/*/unlock_service.html"]
+fix-price.com##.mobile-apps
+fix-price.com##.social-links
+fix-price.com##.subscription-form.subscription
+fix-price.com###app-footer
 forum.armbian.com###ipsLayout_footer
 forum.openwrt.org##.powered-by-discourse
 forum.proxmox.com##.p-footer
@@ -538,6 +547,7 @@ ixbt.com##.editor-js-embed
 ixbt.com##.lg\:mt-3.lg\:flex.gap-y-4.flex-col.shrink-0
 ixbt.com##.lg\:pb-8.lg\:pt-3.rounded-lg.my-3
 ixbt.com##.mt-6.flex-col.flex.mx-auto.relative.text-slate
+ixbt.com##.read-more-box
 ixbt.com##.rounded-2xl.overflow-hidden.flex-col.max-w-full.w-full.flex
 ixbt.com##.sm\:gap-1\.5.shrink-0.gap-1.items-center.flex
 ixbt.com##.text-center.mx-auto > .text-xs
@@ -647,12 +657,17 @@ mail.yandex.ru##.Badge_view_promo
 mail.yandex.ru##.Badge-Dot, .Promozavr, .promozavr-anchor-servicePremiumButton, .Modal-Cell, .Modal-Overlay, .Modal-Wrapper
 mail.yandex.ru##[class*="Banner-"], [class*="qa-LeftColumn-Footer-"], [class*="InboxGPT-"], [class*="InboxGPTOnboarding_"], [class*="BarComponent_root_"], [class*="DisableAdsButton_"], [class*="sidebarPromo"], [class*="promoPanel"]
 mail.yandex.ru##[class*="MobileAppPromo_"]
+mangadex.org##.mt-4 > .justify-center.items-center.flex
 market.yandex.ru##._1ART1, .kbu78, .Ci2no, ._2lt3W, ._2qLdU, ._2uqo-, .FjBw9, .uDAKG, ._3b2kX, _2qLdU
+market.yandex.ru##._2n_9z
+market.yandex.ru##.aJIiw
 market.yandex.ru##.BE0pp > ._1i7sa
+market.yandex.ru##.ds-button_brand_market
 market.yandex.ru##.footerContainer
 market.yandex.ru##.mini-suggest__item_type_nav
 market.yandex.ru##.n-base__footer-container, .side-menu-item_alfaBankPromo, .side-menu-item_vacancies
 market.yandex.ru##.side-menu-item_help
+market.yandex.ru##.uLrPM
 market.yandex.ru##.urbanads-dark
 market.yandex.ru##.wDoko.ds-flex_shr_0
 market.yandex.ru##[id*="\/cardRecommendationRoll"]
@@ -704,6 +719,7 @@ market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/searchContentSync\
 market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/searchContentSync\/seoChips
 market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/seoChips
 market.yandex.ru###\/content\/page\/fancyPage\/seoChips
+market.yandex.ru###\/content\/page\/fomoPopup
 market.yandex.ru###\/content\/page\/footer
 market.yandex.ru###\/content\/page\/layout\/agreementNote
 market.yandex.ru###\/footer
@@ -1375,6 +1391,7 @@ vkvideo.ru##.MenuList__item--recommendation, .MenuList__separator
 vkvideo.ru##.vkuiBanner__modeImage.vkuiBanner__host.vkuiInternalTappable
 vkvideo.ru##.vkuiFixedLayout__filled.vkuiFixedLayout__host > .vkuiRootComponent__host.vkuiCustomScrollView__host > .vkuiRootComponent__host.vkuiDiv__host > .vkuiRootComponent__host.vkuiFlex__directionColumn.vkuiFlex__wrap.vkuiFlex__host
 vkvideo.ru##.vkuiPopper, .vkuiRootComponent.vkuiFlex--align-center > .vkuiRootComponent.vkuiDiv, .MenuList__link
+vkvideo.ru##[class*="AppPromoButton_"]
 vkvideo.ru##[class*="HeaderVideoActions__root-"] > .vkuiRootComponent__host.vkuiDiv__host
 vkvideo.ru##[class*="RightActions__authorsLink"]
 vkvideo.ru##[class*="vkitOnboardingTooltipMarker_"]
@@ -1394,6 +1411,7 @@ wikipedia.org###footer > .noprint
 wikipedia.org###footer-places
 wildberries.ru##.j-b-basket-footer:style(display: block !important)
 wildberries.ru##.j-b-recommended-goods-wrapper
+wildberries.ru##.j-rate-type-pvz
 wildberries.ru##.j-recent-items
 wildberries.ru##.lk-recommendations-list-new
 wildberries.ru##.lk-recommendations-new
@@ -1474,6 +1492,7 @@ yandex.ru,ya.ru##[id*="OfferInfoCheckoutButtonBase"]
 yandex.ru,ya.ru##[id^="ECheckoutButtonBase__"]
 yandex.ru,ya.ru##[id^="EntityFeedback_disclaimerNeuro_"]
 yandex.ru,ya.ru##[id^="MarketCheckoutButtonBase_"]
+yandex.ru,ya.ru##[id^="Toponyms_"]
 yandex.ru,ya.ru##div:has(> [id^="difww"] > .Extralinks-Icon)
 yandex.ru,ya.ru##div[class*="_card"]:has([class*="action-counter.link.organic__url"])
 yandex.ru,ya.ru##div[class*="_card"]:has([class*="AppHeaderPrice"])

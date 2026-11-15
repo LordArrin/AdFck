@@ -3,7 +3,7 @@
 ! Description: Custom filter list for using with the ad blocker
 ! Homepage: https://github.com/LordArrin/AdFck
 ! License: https://github.com/LordArrin/AdFck/blob/main/LICENSE
-! Last modified: 26 October 2026 08:39
+! Last modified: 15 November 2026 09:04
 ! Expires: 24 hours (update frequency)
 ! Issues: https://github.com/LordArrin/AdFck/issues
 ! Syntax: uBlock Origin
@@ -301,6 +301,7 @@ championat.com##.footer, .article-footer__row
 chan.sankakucomplex.com##.companion--draggable_element
 chat.deepseek.com##.a1e75851, .d9fb9344, .fcaa63f8, ._0fcaa63
 chat.qwen.ai##.chat-container-statement
+chat.qwen.ai##.chat-footer
 chatgptchatapp.com##.chat-form-footer, .footer.px-2
 chitai-gorod.ru##.footer
 chosic.com##.textwidget, .donate
@@ -402,6 +403,8 @@ elektroda.*##.title-swicher-wrapper
 estmebelshop.ru##.bottom_block_foot
 euronews.com##.widget--align-center
 extract-audio-online.com###ouibounce-modal, .floating-widget, .modal-content
+f95zone.to##.f95tp-unlockOverlay
+f95zone.to##.js-notices.notices--floating.notices
 f95zone.to###floating-ad-wrapper
 f95zone.to###tn7k9m2x
 f95zone.to###topNotice, .p-footer, .uix_newIndicator
@@ -415,9 +418,11 @@ fanfiction.net###p_footer
 fboom.me###footer, [class*="premium-"]
 fex.net##.fs-page__sidebar-wrapper, .layout__footer
 ficbook.net##.fanfic-hat-cover-picture, .page-footer, .ds-label-hot
+ficbook.net##.flex-column.d-flex > .box-with-button.primary-box
 ficbook.net##.gap-8.align-items-start.flex-column.d-flex.primary-box
 ficbook.net##.home-promo
 ficbook.net##.jsVueComponent.d-contents > .btn-top-bar
+ficbook.net##.premium-descriptions
 ficbook.net##.primary-box-with-button, .page-footer, .fanfic-hat-cover-picture
 ficbook.net##.user-badge
 ficbook.net##[class*="-smart-banner"], [class*="global-banner-"]
@@ -439,6 +444,7 @@ fimfiction.net##ul.navigation-drawer-list [href="/faq"]
 fimfiction.net##ul.navigation-drawer-list [href="/rules"]
 fimfiction.net##ul.navigation-drawer-list > li > [href="/writing-guide"]
 firmware.gem-flash.com###footer, [src="https://unlock.gem-flash.com/*/unlock_service.html"]
+fix-price.com##.animated-banner
 fix-price.com##.mobile-apps
 fix-price.com##.social-links
 fix-price.com##.subscription-form.subscription
@@ -532,6 +538,7 @@ id.sber.ru##.swiper-backface-hidden.swiper-android.swiper-horizontal.swiper-init
 id.sber.ru##[class*="module_recsys_main-swiper-slide-override-"]
 igm.gg##[class*="Banner_layout_"], [class*="Disclaimer_"], [class*="Footer_footer__lower_"], [class*="Modal_modal__overflow_"], [class*="SubscriptionCTA_"], [class*="Template_modal-root_"]
 igromania.ru##.strunmenu
+imeicheck.com##.imei-ad-shell
 indiegala.com##.default-footer
 inkbunny.net##.footer
 inmyroom.ru##.s-Footer, .s-Topbar
@@ -655,6 +662,7 @@ mail.rambler.ru##[class*="Review-root-"], [class*="Digest-digestContainer-"], [c
 mail.ru##.footer, .setting-promo
 mail.yandex.ru##.Badge_view_promo
 mail.yandex.ru##.Badge-Dot, .Promozavr, .promozavr-anchor-servicePremiumButton, .Modal-Cell, .Modal-Overlay, .Modal-Wrapper
+mail.yandex.ru##[class*="_root_"][class*="_menu_"]
 mail.yandex.ru##[class*="Banner-"], [class*="qa-LeftColumn-Footer-"], [class*="InboxGPT-"], [class*="InboxGPTOnboarding_"], [class*="BarComponent_root_"], [class*="DisableAdsButton_"], [class*="sidebarPromo"], [class*="promoPanel"]
 mail.yandex.ru##[class*="MobileAppPromo_"]
 mangadex.org##.mt-4 > .justify-center.items-center.flex
@@ -872,6 +880,7 @@ pikabu.ru##.carousel.story-page-related-carousel
 pikabu.ru##.external_branding
 pikabu.ru##.footer__email
 pikabu.ru##.gamification-btn, .gamification-coins, .pkb-indicator
+pikabu.ru##.header-menu__item_alfa
 pikabu.ru##.header-menu__item_finances
 pikabu.ru##.page-topic-links
 pikabu.ru##.promo-banner-sticky > .footer__email
@@ -952,6 +961,7 @@ qna.habr.com##.layout__footer
 r34.app##[href^="/premium"]
 radiosputnik.ru##.footer__bottom
 randomus.ru##.footer
+rasp.yandex.ru##.TariffsList__segmentPartnerPromo
 reactor.cc##.avatars.sidebarContent
 reactor.cc###usertop_week_content
 reddit.com##.nd\:hidden > .rounded-none.border-none.bg-transparent.m-0.p-0
@@ -1421,6 +1431,7 @@ wildberries.ru##.navbar-pc__icon--ai-assistant:upward(2)
 wildberries.ru##.order-confirmed__bottom-slider
 wildberries.ru##.simple-menu.header__simple-menu
 wildberries.ru##.slider-container.goods-carousel.j-b-recommended-goods-wrapper > .j-b-slider-wrapper.goods-slider.j-b-recommended-goods-wrapper
+wildberries.ru##[class*="banner--"]
 wildberries.ru##[class^="container-"]:has(.navbar-mobile__icon--ai-assistant)
 wildberries.ru###chatNavigation
 wildberries.ru###smartBanner
@@ -1473,6 +1484,7 @@ yandex.ru,ya.ru##.UniSearchLayout-Header
 yandex.ru,ya.ru##[class*="_banner_cu"]
 yandex.ru,ya.ru##[class*="_futuris-snippet"]
 yandex.ru,ya.ru##[class*="_placement_"]
+yandex.ru,ya.ru##[class*="_root_"][class*="_menu_"]
 yandex.ru,ya.ru##[class*="-no-padding-bottom"]:has([class*="UniSearchList"])
 yandex.ru,ya.ru##[class*="EProductSnippet2_shopInfoView"]:upward(li)
 yandex.ru,ya.ru##[class*="extra-width"]:has(img[src*="favicon.yandex.net/favicon/v2/direct.yandex.ru"], [style*="favicon.yandex.net/favicon/v2/direct.yandex.ru"])

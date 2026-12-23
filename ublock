@@ -3,7 +3,7 @@
 ! Description: Custom filter list for using with the ad blocker
 ! Homepage: https://github.com/LordArrin/AdFck
 ! License: https://github.com/LordArrin/AdFck/blob/main/LICENSE
-! Last modified: 15 November 2026 09:04
+! Last modified: 23 December 2026 07:21
 ! Expires: 24 hours (update frequency)
 ! Issues: https://github.com/LordArrin/AdFck/issues
 ! Syntax: uBlock Origin
@@ -130,6 +130,8 @@
 1688tb.com##.layout-main-footer
 1fichier.com###footer
 28bit.ru##.footer, .up-main-promo
+2whois.ru##.tw-cookie-notice
+2whois.ru##.tw-footer
 360.yandex.ru##[class*="BottomText_"], [class*="SocialMediaBlock_"], [class*="forHero_"]
 3dnews.ru##.caption, .comment-warn, .content-block-header.entry-meta, .typo-hint, .footer, .footer-sub, .rbxglob.relatedbox.content-block, .denyOrgsWARN-footer, .slider-track, [href="/competitions"], [href="/job"]
 3dnews.ru###footer, #btwLabel, #currencyTicker, #stripe, #projects, #right-sidebar
@@ -235,6 +237,7 @@ avito.ru##._39d03d65e9198282
 avito.ru##._4bd8e883dee82953
 avito.ru##._709cb01eee979014
 avito.ru##.channel-preview-root_roundAvatar-CozVK
+avito.ru##.cvr-container
 avito.ru##.d6e30380b8439282
 avito.ru##.js-footer-app, [class*="styles-module-footer-"]
 avito.ru##.js-promo-sticky-container
@@ -265,9 +268,11 @@ avito.ru##[class*="mobile-app-module-twoPlates-"]
 avito.ru##[class*="PremiumBanner-"], [class*="DynamicPromoBlock-legal-"], [class*="top-banner-module-root-"]
 avito.ru##[class*="profile-sidebar-navigation__tag_"]
 avito.ru##[class*="ProfileItems-module-bannerRoot-"]
+avito.ru##[class*="promo_withSubtitle-"]
 avito.ru##[class*="promoWidget-"]
 avito.ru##[class*="queries-root_marginTop-"]
 avito.ru##[class*="seo-tags-module-"]
+avito.ru##[class*="seoTags_navGaps-"]
 avito.ru##[class*="services-root-"], [class*="sale-sale-"], [class*="visual-rubricator-grid-"]
 avito.ru##[class*="style__item-view-similars_"]
 avito.ru##[class*="styles-banner-block-k"]
@@ -275,6 +280,8 @@ avito.ru##[class*="styles-module-content_padding_horizontal-"]
 avito.ru##[class*="styles-similars-"]
 avito.ru##[class*="styles\.module__footer_"]
 avito.ru##[class*="top_main_withDesign"]
+avito.ru##[class^="promo-"]
+avito.ru##[class^="slot-"]
 avtodor-tr.ru##.footer
 azurlane.mrlar.dev##.cookies, .gap-1.d-grid
 backit.me##.onboarding-modal.el-dialog__wrapper
@@ -302,6 +309,7 @@ chan.sankakucomplex.com##.companion--draggable_element
 chat.deepseek.com##.a1e75851, .d9fb9344, .fcaa63f8, ._0fcaa63
 chat.qwen.ai##.chat-container-statement
 chat.qwen.ai##.chat-footer
+chat.qwen.ai##[class*="index-module__resp-recommend-prompt"]
 chatgptchatapp.com##.chat-form-footer, .footer.px-2
 chitai-gorod.ru##.footer
 chosic.com##.textwidget, .donate
@@ -404,6 +412,9 @@ estmebelshop.ru##.bottom_block_foot
 euronews.com##.widget--align-center
 extract-audio-online.com###ouibounce-modal, .floating-widget, .modal-content
 f95zone.to##.f95tp-unlockOverlay
+f95zone.to##.f95tpc
+f95zone.to##.f95tpc-crow
+f95zone.to##.is-ready
 f95zone.to##.js-notices.notices--floating.notices
 f95zone.to###floating-ad-wrapper
 f95zone.to###tn7k9m2x
@@ -665,78 +676,8 @@ mail.yandex.ru##.Badge-Dot, .Promozavr, .promozavr-anchor-servicePremiumButton, 
 mail.yandex.ru##[class*="_root_"][class*="_menu_"]
 mail.yandex.ru##[class*="Banner-"], [class*="qa-LeftColumn-Footer-"], [class*="InboxGPT-"], [class*="InboxGPTOnboarding_"], [class*="BarComponent_root_"], [class*="DisableAdsButton_"], [class*="sidebarPromo"], [class*="promoPanel"]
 mail.yandex.ru##[class*="MobileAppPromo_"]
+makfa.ru##.global-footer
 mangadex.org##.mt-4 > .justify-center.items-center.flex
-market.yandex.ru##._1ART1, .kbu78, .Ci2no, ._2lt3W, ._2qLdU, ._2uqo-, .FjBw9, .uDAKG, ._3b2kX, _2qLdU
-market.yandex.ru##._2n_9z
-market.yandex.ru##.aJIiw
-market.yandex.ru##.BE0pp > ._1i7sa
-market.yandex.ru##.ds-button_brand_market
-market.yandex.ru##.footerContainer
-market.yandex.ru##.mini-suggest__item_type_nav
-market.yandex.ru##.n-base__footer-container, .side-menu-item_alfaBankPromo, .side-menu-item_vacancies
-market.yandex.ru##.side-menu-item_help
-market.yandex.ru##.uLrPM
-market.yandex.ru##.urbanads-dark
-market.yandex.ru##.wDoko.ds-flex_shr_0
-market.yandex.ru##[id*="\/cardRecommendationRoll"]
-market.yandex.ru##[id*="\/marketfrontProfileMenuView"][id$="\/referralEntry"]
-market.yandex.ru##[id*="\/MarketNodeProfileMenu"][id$="\/favouriteCategoryMenuItem"]
-market.yandex.ru##[id*="\/MarketNodeProfileMenu"][id$="\/fortuneWheelMenuItem"]
-market.yandex.ru##[id*="\/MarketNodeProfileMenu"][id$="\/yandexBuyForBusinessMenuItem"]
-market.yandex.ru##[id*="\/MarketNodeProfileMenu"][id$="\/yandexHelpMenuItem"]
-market.yandex.ru##[id^="/content/page/fancyPage/actualOrders/carousel/snippet-"][id$="/buttons/upsell"]
-market.yandex.ru##[id^="\/lightRecommendationRoll"]
-market.yandex.ru##[id^="\/marketfrontRecomLayout"][id*="\/recomLayoutItem_"]:has(._11QAm)
-market.yandex.ru##[id$="/HELP_IS_NEAR"], [id$="/VTB_SPECIAL"], [id$="/VACANCIES"], [id$="/CHANGE_BUSINESS_TYPE_BUSINESS"], [id$="/OPEN_OUTLET"], [id$="/SELL_ON_MARKET"], [id$="/CHAT_LIST"], [id$="/accounts"], [id$="/gamesHubEntryPoint"], [id$="/ABOUT_MARKET"], [id$="/BLACK_MARKET"], [id$="/HELP_IS_NEAR"], [id$="/OPEN_OUTLET"], [id$="/REFERRAL_PAYMENTS"], [id$="/SELL_ON_MARKET"]
-market.yandex.ru###\/content\/footer
-market.yandex.ru###\/content\/header\/header\/ecomAssistantModalTrigger
-market.yandex.ru###\/content\/header\/header\/search\/cms
-market.yandex.ru###\/content\/header\/header\/superAppHotlinks
-market.yandex.ru###\/content\/header\/topMenu\/tabs\/market2BusinessTab
-market.yandex.ru###\/content\/page\/content\/\@marketfront\\\/VisibilityLoaderMarket
-market.yandex.ru###\/content\/page\/content\/\@mf-online-ux\\\/CartContent\/\@mf-online-ux\\\/CartFintechAgitation
-market.yandex.ru###\/content\/page\/content\/\@mf-online-ux\\\/CartLegalInfo
-market.yandex.ru###\/content\/page\/fancyPage\/\@chef\\\/cart\\\/CartLayout\/\@chef\\\/cart\\\/ChefCartLegalInformation
-market.yandex.ru###\/content\/page\/fancyPage\/agitationsBlock
-market.yandex.ru###\/content\/page\/fancyPage\/breadcrumbs
-market.yandex.ru###\/content\/page\/fancyPage\/content\/seoText
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/description\/specs\/specsWarnings
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/heroBannerCarousel
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/hintInformer
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/kkmCarousel
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/kkmCommon\/kkmRecommendations\/kkmCarousel\/content
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/liveStreamBannerPreview
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/madvIncut
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/madvIncutWrapper\/header
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/mainDO > div > .cia-cs.cia-vs
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/productWarnings
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/reasonToBuy
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/recommendationRoll
-market.yandex.ru###\/content\/page\/fancyPage\/defaultPage\/verifiedBadge
-market.yandex.ru###\/content\/page\/fancyPage\/fomoPopup
-market.yandex.ru###\/content\/page\/fancyPage\/heroBannerCarousel\/content
-market.yandex.ru###\/content\/page\/fancyPage\/heroBannerCarousel\/heroBanner\/content
-market.yandex.ru###\/content\/page\/fancyPage\/highRelevanceNotification
-market.yandex.ru###\/content\/page\/fancyPage\/ordersList\/agitationsBlock
-market.yandex.ru###\/content\/page\/fancyPage\/recommendationRoll
-market.yandex.ru###\/content\/page\/fancyPage\/recommendationRollTabs\/tabs
-market.yandex.ru###\/content\/page\/fancyPage\/reviewPollPopup
-market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/m2bSearchEntryPoint
-market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/searchBreadcrumbs
-market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/searchContentSync\/searchBreadcrumbs
-market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/searchContentSync\/seoChips
-market.yandex.ru###\/content\/page\/fancyPage\/searchContent\/seoChips
-market.yandex.ru###\/content\/page\/fancyPage\/seoChips
-market.yandex.ru###\/content\/page\/fomoPopup
-market.yandex.ru###\/content\/page\/footer
-market.yandex.ru###\/content\/page\/layout\/agreementNote
-market.yandex.ru###\/footer
-market.yandex.ru###\/header\/ecomAssistantModalTrigger
-market.yandex.ru###optimize
-market.yandex.ru###pwaPushPopup
-market.yandex.ru###RecommendationRollTabs
-market.yandex.ru###searchSeoFooterChips
-market.yandex.ru##div.modalFloatPortal
 matreshka.tv##.align-items-center.smart-app-banner.justify-content-between.d-flex
 matreshka.tv##.container-notice, .donation-matr-button, .cookies, .download-section, .menu__info, .player-foreign-agent,
 matreshka.tv##.menu__divider, .menu__title, .menu__info, .download-section
@@ -766,43 +707,6 @@ msi.com##.footer, .footer-component, .msiFooter, .care
 mts.ru##[class*="footer_"]
 music.mts.ru##.prp-profile-menu-premium, [class*="base-system-banner_"], [class*="footer_"]
 music.mts.ru##[class*="music-subscription-block_wrapper_"], [class*="fog-play-banner_"]
-music.yandex.ru##.column-chart
-music.yandex.ru##.d-explicit-mark
-music.yandex.ru##.footer
-music.yandex.ru##.page-line__subtitle-wrapper
-music.yandex.ru##.page-line_clips, .page-line__subtitle-wrapper, .page-main__albums, .page-main__playlists, .page-main__genres, .column-chart, .sidebar-rup__special-station-section, .footer
-music.yandex.ru##.sidebar-rup__special-station-section
-music.yandex.ru##[class*="_footerContainer"]
-music.yandex.ru##[class*="CollectionPage_description_"]
-music.yandex.ru##[class*="CollectionPage_footer_"]
-music.yandex.ru##[class*="CommunicationModal_root_"]
-music.yandex.ru##[class*="CompositeHeader_"]
-music.yandex.ru##[class*="Donation"]
-music.yandex.ru##[class*="Donations_root_"]
-music.yandex.ru##[class*="ExplicitMarkIcon_"]
-music.yandex.ru##[class*="Footer_root_"]
-music.yandex.ru##[class*="Gr0Nt"]
-music.yandex.ru##[class*="InStyle_tabCarousel_"]
-music.yandex.ru##[class*="MainPage_feedbackForm_"]
-music.yandex.ru##[class*="MainPage_footer_"]
-music.yandex.ru##[class*="MainPage_specialHeaderContainer_"]
-music.yandex.ru##[class*="Meta_explicitMark_"]
-music.yandex.ru##[class*="NavbarDesktop_subTitle_"]
-music.yandex.ru##[class*="NavbarDesktopAnimatedBar_root_"]
-music.yandex.ru##[class*="NavbarDesktopPlusBar_root_"]
-music.yandex.ru##[class*="PageHeaderArtist_donateControl_"]
-music.yandex.ru##[class*="PageHeaderArtist_donationButtonTooltip_"]
-music.yandex.ru##[class*="PaymentWidgetModal_root_"]
-music.yandex.ru##[class*="PaywallModal_root_"]
-music.yandex.ru##[class*="PlaylistPageFooter_"]
-music.yandex.ru##[class*="PlusModal_root_"]
-music.yandex.ru##[class*="Skeleton_header_"]
-music.yandex.ru##[class*="VibeBlock_button_"]
-music.yandex.ru##[class*="VibeBlock_subscriptionText_"]
-music.yandex.ru##[class*="VibePage_wheel_"]
-music.yandex.ru##[class*="VibePage_words_"]
-music.yandex.ru##[class*="Vibes_important_"]
-music.yandex.ru###_r_bm_
 mvideo.ru##[class*="footer__grid"], .footer, .layout__footer
 mvideo.ru###mvid-banners-container
 mvideo.ru##mvid-our-advantages-mp
@@ -850,6 +754,7 @@ onlinetrade.ru##.footer__countersline, .footer__infoline, .indexHat__cover
 onlinetrade.ru##.itemCount__green
 onlinetrade.ru###footer
 opennet.ru##.promo-banner
+opennet.ru###as2 > form > div:nth-of-type(2)
 openvpn.net##.site-copyright
 openweathermap.org###chat-banner
 openweathermap.org###footer-website
@@ -880,10 +785,14 @@ pikabu.ru##.carousel.story-page-related-carousel
 pikabu.ru##.external_branding
 pikabu.ru##.footer__email
 pikabu.ru##.gamification-btn, .gamification-coins, .pkb-indicator
+pikabu.ru##.gamification-tasks-carousel
 pikabu.ru##.header-menu__item_alfa
 pikabu.ru##.header-menu__item_finances
+pikabu.ru##.ny27-countdown
+pikabu.ru##.ny27-ornament
 pikabu.ru##.page-topic-links
 pikabu.ru##.promo-banner-sticky > .footer__email
+pikabu.ru##.sidebar-block-email
 pikabu.ru##.sidebar-game, .sidebar-gamification
 pikabu.ru##.sidebar-menu__item:nth-of-type(8), .sidebar-menu__item:nth-of-type(9), .sidebar-menu__item:nth-of-type(10), .sidebar-menu__item:nth-of-type(11), .sidebar-menu__item:nth-of-type(12), .sidebar-menu__item:nth-of-type(13), .sidebar-menu__item:nth-of-type(14)
 pikabu.ru##.sidebar-products-temp
@@ -956,6 +865,8 @@ products.aspose.app###DynabicMenuFooter
 promotion.aliexpress.ru##.ae-ru-footer
 pugetsystems.com##.site-footer, [class*="banner-"]
 pve.server##.pwt-justify-content-center.pwt-interactive.pwt-d-flex.pwt-p-2.pwt-card
+pypi.org###psf-fundraiser-banner
+pypi.org###sticky-notifications
 qmodapks.com##.site-footer
 qna.habr.com##.layout__footer
 r34.app##[href^="/premium"]
@@ -1003,6 +914,7 @@ rule34.paheal.net##footer
 rule34.xxx##.content > span
 rule34.xxx##.horizontalFlexWithMargins:nth-of-type(4), .horizontalFlexWithMargins:nth-of-type(5)
 rule34.xxx##.leftside.dp, .rightside.dp
+rule34.xxx##.sidebar > span
 rule34.xxx##[href^="http://waifu2x.booru.pics/*"]
 rule34.xxx##[href^="https://tsyndicate.com/api/v1/direct/6d0057751e904b7da03a03d7cd5bd0f1"]
 rule34.xxx##[href="#"] > b
@@ -1096,11 +1008,14 @@ svggenie.com##.overflow-hidden.border-outline-variant
 sztomato.com##.scrollsidebar, .container
 sztomato.com###banner_scroll
 t-j.ru##[class*="_articleRef_"]
+t2.ru##.t2-footer__wrapper
 tabler.io##.banner
 tankionline.com##.cookies-int
 tbib.org##span.thumb > [href] > b
 techradar.com###affiliate-disclaimer
 techradar.com###widgetArea17
+teltarif.de##.art > div > .noprint.cb
+teltarif.de###SpaceMain
 terabox.*##.capacity-expansion, .coupon-Popup-box, .footer, .header-btn-text, .loading-carousel-box, .membership-entry, .popup, .share-popup-bg, .v-modal, .vip-wrap, .vjs-full-menu-badge, .vjs-menu-item-badge, .vjs-menu-title, .vjs-modal-pay-guid, .dialog-extra-del, .membership-entry-new, .operate-popup-box, .operate-top-notice
 terabox.*##[class*="bottom-tip-"], [class*="card-premium-"], [class*="premium"]
 terabox.*##a.header-btn:nth-of-type(3), a.header-btn:nth-of-type(4), a.header-btn:nth-of-type(5), a.header-btn:nth-of-type(6)
@@ -1408,6 +1323,7 @@ vkvideo.ru##[class*="vkitOnboardingTooltipMarker_"]
 vkvideo.ru##[class*="vkuiMiniInfoCell__textWrapNowrap"]
 vkvideo.ru##[class*="vkuiSeparator_"]
 vkvideo.ru###movies, #recommended_live_videos, #serials, #sport_videos, #tvshow_playlists
+vkvideo.ru###onboarding_tooltip_content
 vps.today##.border-top-0, .border
 vps.today##div.margin-bottom.card-bordered.card:nth-of-type(2)
 vps.today##div.margin-bottom.card-bordered.card:nth-of-type(6)
@@ -1419,6 +1335,7 @@ wikihow.com##.wh_ad_inner, .fluid, .house-promo
 wikihow.com###footer
 wikipedia.org###footer > .noprint
 wikipedia.org###footer-places
+wildberries.ru##.img-plug--error
 wildberries.ru##.j-b-basket-footer:style(display: block !important)
 wildberries.ru##.j-b-recommended-goods-wrapper
 wildberries.ru##.j-rate-type-pvz
@@ -1434,6 +1351,7 @@ wildberries.ru##.slider-container.goods-carousel.j-b-recommended-goods-wrapper >
 wildberries.ru##[class*="banner--"]
 wildberries.ru##[class^="container-"]:has(.navbar-mobile__icon--ai-assistant)
 wildberries.ru###chatNavigation
+wildberries.ru###footerContainer
 wildberries.ru###smartBanner
 wildberries.ru##div.catalog-banner
 wlux.net##.xtr-message-block, .notices--floating, .notice--thnoticesplus_error, .notice--welcome
@@ -1519,6 +1437,8 @@ yandex.ru,ya.ru##li:has([class*="Products"])
 yandex.ru,ya.ru##li:has([class*="Video"])
 yandex.ru##:xpath(//div[parent::div and string-length(normalize-space(@class))=20 and .//div[string-length(normalize-space(@class))=19 and div[string-length(normalize-space(@class))=19]]])
 yandex.ru##.ECheckoutButton
+yandex.ru##[id^="Brandzone"]
+yandex.ru##div.main__carousel-item
 yougame.biz##.yg_first_post
 youtube.com##.iv-click-target
 youtube.com##.ryd-premium-teaser

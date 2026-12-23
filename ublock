@@ -3,7 +3,7 @@
 ! Description: Custom filter list for using with the ad blocker
 ! Homepage: https://github.com/LordArrin/AdFck
 ! License: https://github.com/LordArrin/AdFck/blob/main/LICENSE
-! Last modified: 23 December 2026 07:21
+! Last modified: 23 December 2026 08:14
 ! Expires: 24 hours (update frequency)
 ! Issues: https://github.com/LordArrin/AdFck/issues
 ! Syntax: uBlock Origin
@@ -707,6 +707,20 @@ msi.com##.footer, .footer-component, .msiFooter, .care
 mts.ru##[class*="footer_"]
 music.mts.ru##.prp-profile-menu-premium, [class*="base-system-banner_"], [class*="footer_"]
 music.mts.ru##[class*="music-subscription-block_wrapper_"], [class*="fog-play-banner_"]
+music.yandex.ru#@#div[class*="TrackModal_root__"][class*="_placement_"]
+music.yandex.ru#@#div[role="dialog"][class*="TrackModal_root__"]
+music.yandex.ru##.VibePage_wheel__E_p8_
+music.yandex.ru##.VibePage_words__39Mii
+music.yandex.ru##div[class*="VirtualizedSkeletonBlock_root__"]:has(a[href="/collection/non-music"])
+music.yandex.ru##div[class*="VirtualizedSkeletonBlock_root__"]:has(h2:has-text("Клипы в коллекции"))
+music.yandex.ru##div[class*="VirtualizedSkeletonBlock_root__"]:has(h2:has-text("Моя волна на двоих"))
+music.yandex.ru##div[class*="VirtualizedSkeletonBlock_root__"]:has(h2:has-text("Подкасты и книги"))
+music.yandex.ru##div[class*="VirtualizedSkeletonBlock_root__"]:has(section[data-intersection-property-id="collection_wave_rooms"])
+music.yandex.ru##div[data-floating-ui-portal] div[class*="_overlay_"]:style(display: block !important;)
+music.yandex.ru##div[data-floating-ui-portal] div[class*="TrackModal_root__"]:style(display: block !important; visibility: visible !important;)
+music.yandex.ru##li:has(a[href="/concerts"])
+music.yandex.ru##li:has(a[href="/non-music"])
+music.yandex.ru##li:has(a[href="/plus"])
 mvideo.ru##[class*="footer__grid"], .footer, .layout__footer
 mvideo.ru###mvid-banners-container
 mvideo.ru##mvid-our-advantages-mp
@@ -1335,6 +1349,8 @@ wikihow.com##.wh_ad_inner, .fluid, .house-promo
 wikihow.com###footer
 wikipedia.org###footer > .noprint
 wikipedia.org###footer-places
+wildberries.ru#@#button[class*="_buttonMain"][class*="filters-desktop__btn-main"]
+wildberries.ru##.filters-desktop__footer:style(display: flex !important; visibility: visible !important; z-index: 100 !important;)
 wildberries.ru##.img-plug--error
 wildberries.ru##.j-b-basket-footer:style(display: block !important)
 wildberries.ru##.j-b-recommended-goods-wrapper
@@ -1353,6 +1369,7 @@ wildberries.ru##[class^="container-"]:has(.navbar-mobile__icon--ai-assistant)
 wildberries.ru###chatNavigation
 wildberries.ru###footerContainer
 wildberries.ru###smartBanner
+wildberries.ru##button.filters-desktop__btn-main:style(display: flex !important; visibility: visible !important; opacity: 1 !important;)
 wildberries.ru##div.catalog-banner
 wlux.net##.xtr-message-block, .notices--floating, .notice--thnoticesplus_error, .notice--welcome
 wordpress.com##.current-site__notices
